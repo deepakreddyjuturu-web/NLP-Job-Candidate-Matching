@@ -1,0 +1,72 @@
+{
+  "seed": 42,
+  "cv_count": 916,
+  "job_count": 8,
+  "cv_categories": {
+    "INFORMATION-TECHNOLOGY": 120,
+    "ACCOUNTANT": 118,
+    "ENGINEERING": 118,
+    "FINANCE": 117,
+    "SALES": 116,
+    "HEALTHCARE": 115,
+    "HR": 110,
+    "TEACHER": 102
+  },
+  "cv_token_mean": 303.0043668122271,
+  "cv_token_median": 284.0,
+  "train_vocab": 606,
+  "tfidf_vocab": 597,
+  "section_nonempty": {
+    "skills": 913,
+    "experience": 886,
+    "education": 904,
+    "free_text": 910
+  },
+  "jd_min_words": 230,
+  "jd_max_words": 239,
+  "splits": {
+    "train": {
+      "candidates": 549,
+      "pairs": 4392,
+      "positive": 549,
+      "negative": 3843
+    },
+    "dev": {
+      "candidates": 183,
+      "pairs": 1464,
+      "positive": 183,
+      "negative": 1281
+    },
+    "test": {
+      "candidates": 184,
+      "pairs": 1472,
+      "positive": 184,
+      "negative": 1288
+    }
+  },
+  "feedback": {
+    "counts": {
+      "train": 240,
+      "dev": 80,
+      "test": 80
+    },
+    "groups": {
+      "train": 24,
+      "dev": 8,
+      "test": 8
+    },
+    "word2vec_test_coverage": 0.7571685606060606
+  },
+  "fusion_skill_weight": 0.05,
+  "selected_svm": {
+    "lr": 0.03,
+    "epochs": 15,
+    "lam": 0.03
+  },
+  "selected_nn": {
+    "lr": 0.001,
+    "hidden": 64,
+    "epochs": 70,
+    "lam": 0.001
+  }
+}

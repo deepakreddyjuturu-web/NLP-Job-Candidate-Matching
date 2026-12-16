@@ -1,0 +1,401 @@
+feedback_id,template_group,text,label
+F00409,G004,The application form repeatedly failed to save while waiting for a decision. My impression of the experience was unfair.,0
+F10904,G109,The assessment instructions were fair and transparent during the follow-up. In general it seemed fair.,1
+F11508,G115,I did not feel rushed during the discussion during the online application. The process felt fair to me.,1
+F11604,G116,The instructions were not confusing during the follow-up. In general it seemed helpful.,1
+F00406,G004,The application form repeatedly failed to save after the final interview. I would describe it as unhelpful.,0
+F00208,G002,My interview was cancelled without an explanation during the online application. The process felt unhelpful to me.,0
+F11900,G119,"The process made me confident about applying again after the application. Overall, it felt reassuring.",1
+F11202,G112,I understood the purpose of each hiring stage during the screening stage. I found the process supportive.,1
+F00507,G005,I felt dismissed during the hiring process throughout the recruitment process. It came across as unprofessional.,0
+F00902,G009,The assessment instructions were confusing and unfair during the screening stage. I found the process confusing.,0
+F11902,G119,The process made me confident about applying again during the screening stage. I found the process clear.,1
+F01005,G010,My request for accessibility support was ignored while arranging the interview. The overall impression was frustrating.,0
+F10308,G103,I appreciated the detailed feedback after my application during the online application. The process felt clear to me.,1
+F01308,G013,The feedback was vague and unhelpful during the online application. The process felt confusing to me.,0
+F01407,G014,Communication felt rude and unprofessional throughout the recruitment process. It came across as confusing.,0
+F01604,G016,The instructions were not clear during the follow-up. In general it seemed unhelpful.,0
+F10403,G104,The application form was simple and easy to complete before the assessment. That was a smooth experience.,1
+F00107,G001,The recruiter ignored several of my questions throughout the recruitment process. It came across as stressful.,0
+F10909,G109,The assessment instructions were fair and transparent while waiting for a decision. My impression of the experience was efficient.,1
+F10503,G105,I felt respected throughout the hiring process before the assessment. That was a efficient experience.,1
+F00701,G007,The interviewer seemed unprepared and distracted during the first interview. The experience was stressful.,0
+F11609,G116,The instructions were not confusing while waiting for a decision. My impression of the experience was respectful.,1
+F00501,G005,I felt dismissed during the hiring process during the first interview. The experience was delayed.,0
+F10707,G107,The interviewer was prepared and supportive throughout the recruitment process. It came across as supportive.,1
+F10009,G100,I received clear instructions before the interview while waiting for a decision. My impression of the experience was reassuring.,1
+F10608,G106,They promptly explained the next steps during the online application. The process felt supportive to me.,1
+F11908,G119,The process made me confident about applying again during the online application. The process felt smooth to me.,1
+F10002,G100,I received clear instructions before the interview during the screening stage. I found the process professional.,1
+F01607,G016,The instructions were not clear throughout the recruitment process. It came across as unfair.,0
+F01702,G017,I experienced unnecessary delays at every stage during the screening stage. I found the process disappointing.,0
+F00509,G005,I felt dismissed during the hiring process while waiting for a decision. My impression of the experience was dismissive.,0
+F00503,G005,I felt dismissed during the hiring process before the assessment. That was a stressful experience.,0
+F00404,G004,The application form repeatedly failed to save during the follow-up. In general it seemed stressful.,0
+F00009,G000,I never received a reply after submitting my application while waiting for a decision. My impression of the experience was disappointing.,0
+F10505,G105,I felt respected throughout the hiring process while arranging the interview. The overall impression was helpful.,1
+F10304,G103,I appreciated the detailed feedback after my application during the follow-up. In general it seemed smooth.,1
+F01504,G015,I felt rushed and unable to ask questions during the follow-up. In general it seemed disappointing.,0
+F00800,G008,"I was given conflicting information about the role after the application. Overall, it felt stressful.",0
+F10509,G105,I felt respected throughout the hiring process while waiting for a decision. My impression of the experience was supportive.,1
+F00403,G004,The application form repeatedly failed to save before the assessment. That was a disorganised experience.,0
+F01806,G018,My concerns were not taken seriously after the final interview. I would describe it as dismissive.,0
+F00809,G008,I was given conflicting information about the role while waiting for a decision. My impression of the experience was disorganised.,0
+F00300,G003,"I waited for weeks with no updates after the application. Overall, it felt unfair.",0
+F01800,G018,"My concerns were not taken seriously after the application. Overall, it felt stressful.",0
+F10209,G102,The interview started on time and felt organised while waiting for a decision. My impression of the experience was clear.,1
+F01301,G013,The feedback was vague and unhelpful during the first interview. The experience was dismissive.,0
+F00400,G004,"The application form repeatedly failed to save after the application. Overall, it felt dismissive.",0
+F10907,G109,The assessment instructions were fair and transparent throughout the recruitment process. It came across as timely.,1
+F01202,G012,I could not understand why I was rejected during the screening stage. I found the process dismissive.,0
+F11403,G114,Communication was friendly and professional before the assessment. That was a smooth experience.,1
+F11705,G117,There was no unnecessary delay in the response while arranging the interview. The overall impression was professional.,1
+F10606,G106,They promptly explained the next steps after the final interview. I would describe it as professional.,1
+F01501,G015,I felt rushed and unable to ask questions during the first interview. The experience was delayed.,0
+F10405,G104,The application form was simple and easy to complete while arranging the interview. The overall impression was reassuring.,1
+F00207,G002,My interview was cancelled without an explanation throughout the recruitment process. It came across as disappointing.,0
+F11404,G114,Communication was friendly and professional during the follow-up. In general it seemed efficient.,1
+F00103,G001,The recruiter ignored several of my questions before the assessment. That was a dismissive experience.,0
+F10705,G107,The interviewer was prepared and supportive while arranging the interview. The overall impression was professional.,1
+F01704,G017,I experienced unnecessary delays at every stage during the follow-up. In general it seemed confusing.,0
+F01305,G013,The feedback was vague and unhelpful while arranging the interview. The overall impression was stressful.,0
+F10808,G108,I was kept informed during the waiting period during the online application. The process felt timely to me.,1
+F01805,G018,My concerns were not taken seriously while arranging the interview. The overall impression was unfair.,0
+F10206,G102,The interview started on time and felt organised after the final interview. I would describe it as efficient.,1
+F10702,G107,The interviewer was prepared and supportive during the screening stage. I found the process reassuring.,1
+F11800,G118,"The interviewer answered my concerns clearly after the application. Overall, it felt efficient.",1
+F10301,G103,I appreciated the detailed feedback after my application during the first interview. The experience was supportive.,1
+F01206,G012,I could not understand why I was rejected after the final interview. I would describe it as stressful.,0
+F11300,G113,"The team gave useful advice on my application after the application. Overall, it felt fair.",1
+F11207,G112,I understood the purpose of each hiring stage throughout the recruitment process. It came across as reassuring.,1
+F11203,G112,I understood the purpose of each hiring stage before the assessment. That was a respectful experience.,1
+F00408,G004,The application form repeatedly failed to save during the online application. The process felt unprofessional to me.,0
+F01303,G013,The feedback was vague and unhelpful before the assessment. That was a delayed experience.,0
+F10100,G101,"The recruiter listened carefully to my questions after the application. Overall, it felt clear.",1
+F10605,G106,They promptly explained the next steps while arranging the interview. The overall impression was clear.,1
+F01405,G014,Communication felt rude and unprofessional while arranging the interview. The overall impression was disappointing.,0
+F01409,G014,Communication felt rude and unprofessional while waiting for a decision. My impression of the experience was unfair.,0
+F00804,G008,I was given conflicting information about the role during the follow-up. In general it seemed unprofessional.,0
+F10604,G106,They promptly explained the next steps during the follow-up. In general it seemed helpful.,1
+F11602,G116,The instructions were not confusing during the screening stage. I found the process efficient.,1
+F10805,G108,I was kept informed during the waiting period while arranging the interview. The overall impression was fair.,1
+F11504,G115,I did not feel rushed during the discussion during the follow-up. In general it seemed reassuring.,1
+F11200,G112,"I understood the purpose of each hiring stage after the application. Overall, it felt professional.",1
+F01300,G013,"The feedback was vague and unhelpful after the application. Overall, it felt unfair.",0
+F00205,G002,My interview was cancelled without an explanation while arranging the interview. The overall impression was disorganised.,0
+F00200,G002,"My interview was cancelled without an explanation after the application. Overall, it felt unprofessional.",0
+F10704,G107,The interviewer was prepared and supportive during the follow-up. In general it seemed clear.,1
+F11006,G110,The recruiter responded to my accessibility request after the final interview. I would describe it as timely.,1
+F00003,G000,I never received a reply after submitting my application before the assessment. That was a unfair experience.,0
+F10307,G103,I appreciated the detailed feedback after my application throughout the recruitment process. It came across as helpful.,1
+F00101,G001,The recruiter ignored several of my questions during the first interview. The experience was unprofessional.,0
+F00608,G006,They did not explain what would happen next during the online application. The process felt dismissive to me.,0
+F00301,G003,I waited for weeks with no updates during the first interview. The experience was dismissive.,0
+F01306,G013,The feedback was vague and unhelpful after the final interview. I would describe it as disappointing.,0
+F11607,G116,The instructions were not confusing throughout the recruitment process. It came across as fair.,1
+F11605,G116,The instructions were not confusing while arranging the interview. The overall impression was clear.,1
+F10903,G109,The assessment instructions were fair and transparent before the assessment. That was a professional experience.,1
+F10809,G108,I was kept informed during the waiting period while waiting for a decision. My impression of the experience was smooth.,1
+F01506,G015,I felt rushed and unable to ask questions after the final interview. I would describe it as confusing.,0
+F01108,G011,The interview schedule changed at the last minute during the online application. The process felt disappointing to me.,0
+F11700,G117,"There was no unnecessary delay in the response after the application. Overall, it felt smooth.",1
+F11000,G110,"The recruiter responded to my accessibility request after the application. Overall, it felt helpful.",1
+F11509,G115,I did not feel rushed during the discussion while waiting for a decision. My impression of the experience was supportive.,1
+F01703,G017,I experienced unnecessary delays at every stage before the assessment. That was a unhelpful experience.,0
+F00903,G009,The assessment instructions were confusing and unfair before the assessment. That was a unprofessional experience.,0
+F00206,G002,My interview was cancelled without an explanation after the final interview. I would describe it as stressful.,0
+F11808,G118,The interviewer answered my concerns clearly during the online application. The process felt timely to me.,1
+F10007,G100,I received clear instructions before the interview throughout the recruitment process. It came across as smooth.,1
+F00401,G004,The application form repeatedly failed to save during the first interview. The experience was frustrating.,0
+F11309,G113,The team gave useful advice on my application while waiting for a decision. My impression of the experience was professional.,1
+F00201,G002,My interview was cancelled without an explanation during the first interview. The experience was unfair.,0
+F00904,G009,The assessment instructions were confusing and unfair during the follow-up. In general it seemed unfair.,0
+F01505,G015,I felt rushed and unable to ask questions while arranging the interview. The overall impression was unhelpful.,0
+F00108,G001,The recruiter ignored several of my questions during the online application. The process felt disappointing to me.,0
+F00803,G008,I was given conflicting information about the role before the assessment. That was a confusing experience.,0
+F11303,G113,The team gave useful advice on my application before the assessment. That was a timely experience.,1
+F10906,G109,The assessment instructions were fair and transparent after the final interview. I would describe it as respectful.,1
+F10101,G101,The recruiter listened carefully to my questions during the first interview. The experience was professional.,1
+F00604,G006,They did not explain what would happen next during the follow-up. In general it seemed unhelpful.,0
+F01200,G012,"I could not understand why I was rejected after the application. Overall, it felt unprofessional.",0
+F10609,G106,They promptly explained the next steps while waiting for a decision. My impression of the experience was respectful.,1
+F01103,G011,The interview schedule changed at the last minute before the assessment. That was a dismissive experience.,0
+F10006,G100,I received clear instructions before the interview after the final interview. I would describe it as timely.,1
+F01907,G019,The process discouraged me from applying again throughout the recruitment process. It came across as delayed.,0
+F00801,G008,I was given conflicting information about the role during the first interview. The experience was disappointing.,0
+F11009,G110,The recruiter responded to my accessibility request while waiting for a decision. My impression of the experience was reassuring.,1
+F11409,G114,Communication was friendly and professional while waiting for a decision. My impression of the experience was fair.,1
+F11708,G117,There was no unnecessary delay in the response during the online application. The process felt respectful to me.,1
+F11103,G111,The schedule was flexible and convenient before the assessment. That was a supportive experience.,1
+F10109,G101,The recruiter listened carefully to my questions while waiting for a decision. My impression of the experience was helpful.,1
+F00500,G005,"I felt dismissed during the hiring process after the application. Overall, it felt frustrating.",0
+F11108,G111,The schedule was flexible and convenient during the online application. The process felt reassuring to me.,1
+F00407,G004,The application form repeatedly failed to save throughout the recruitment process. It came across as confusing.,0
+F00708,G007,The interviewer seemed unprepared and distracted during the online application. The process felt frustrating to me.,0
+F11507,G115,I did not feel rushed during the discussion throughout the recruitment process. It came across as professional.,1
+F01304,G013,The feedback was vague and unhelpful during the follow-up. In general it seemed disorganised.,0
+F01903,G019,The process discouraged me from applying again before the assessment. That was a unprofessional experience.,0
+F11502,G115,I did not feel rushed during the discussion during the screening stage. I found the process smooth.,1
+F01502,G015,I felt rushed and unable to ask questions during the screening stage. I found the process disorganised.,0
+F11804,G118,The interviewer answered my concerns clearly during the follow-up. In general it seemed professional.,1
+F01700,G017,"I experienced unnecessary delays at every stage after the application. Overall, it felt disorganised.",0
+F01309,G013,The feedback was vague and unhelpful while waiting for a decision. My impression of the experience was unprofessional.,0
+F11003,G110,The recruiter responded to my accessibility request before the assessment. That was a fair experience.,1
+F11901,G119,The process made me confident about applying again during the first interview. The experience was helpful.,1
+F10205,G102,The interview started on time and felt organised while arranging the interview. The overall impression was smooth.,1
+F01706,G017,I experienced unnecessary delays at every stage after the final interview. I would describe it as unfair.,0
+F01209,G012,I could not understand why I was rejected while waiting for a decision. My impression of the experience was confusing.,0
+F11005,G110,The recruiter responded to my accessibility request while arranging the interview. The overall impression was respectful.,1
+F00001,G000,I never received a reply after submitting my application during the first interview. The experience was confusing.,0
+F10900,G109,"The assessment instructions were fair and transparent after the application. Overall, it felt reassuring.",1
+F01602,G016,The instructions were not clear during the screening stage. I found the process stressful.,0
+F11501,G115,I did not feel rushed during the discussion during the first interview. The experience was timely.,1
+F00707,G007,The interviewer seemed unprepared and distracted throughout the recruitment process. It came across as dismissive.,0
+F10408,G104,The application form was simple and easy to complete during the online application. The process felt professional to me.,1
+F11004,G110,The recruiter responded to my accessibility request during the follow-up. In general it seemed supportive.,1
+F11506,G115,I did not feel rushed during the discussion after the final interview. I would describe it as clear.,1
+F10602,G106,They promptly explained the next steps during the screening stage. I found the process efficient.,1
+F00007,G000,I never received a reply after submitting my application throughout the recruitment process. It came across as disorganised.,0
+F11407,G114,Communication was friendly and professional throughout the recruitment process. It came across as clear.,1
+F11406,G114,Communication was friendly and professional after the final interview. I would describe it as helpful.,1
+F01000,G010,"My request for accessibility support was ignored after the application. Overall, it felt unhelpful.",0
+F00308,G003,I waited for weeks with no updates during the online application. The process felt confusing to me.,0
+F00000,G000,"I never received a reply after submitting my application after the application. Overall, it felt unhelpful.",0
+F01105,G011,The interview schedule changed at the last minute while arranging the interview. The overall impression was delayed.,0
+F00908,G009,The assessment instructions were confusing and unfair during the online application. The process felt disorganised to me.,0
+F10600,G106,"They promptly explained the next steps after the application. Overall, it felt timely.",1
+F11301,G113,The team gave useful advice on my application during the first interview. The experience was supportive.,1
+F11703,G117,There was no unnecessary delay in the response before the assessment. That was a helpful experience.,1
+F10804,G108,I was kept informed during the waiting period during the follow-up. In general it seemed professional.,1
+F10008,G100,I received clear instructions before the interview during the online application. The process felt efficient to me.,1
+F01609,G016,The instructions were not clear while waiting for a decision. My impression of the experience was frustrating.,0
+F11707,G117,There was no unnecessary delay in the response throughout the recruitment process. It came across as supportive.,1
+F01802,G018,My concerns were not taken seriously during the screening stage. I found the process unhelpful.,0
+F00907,G009,The assessment instructions were confusing and unfair throughout the recruitment process. It came across as delayed.,0
+F10108,G101,The recruiter listened carefully to my questions during the online application. The process felt reassuring to me.,1
+F01708,G017,I experienced unnecessary delays at every stage during the online application. The process felt frustrating to me.,0
+F00706,G007,The interviewer seemed unprepared and distracted after the final interview. I would describe it as unfair.,0
+F11709,G117,There was no unnecessary delay in the response while waiting for a decision. My impression of the experience was timely.,1
+F00606,G006,They did not explain what would happen next after the final interview. I would describe it as unprofessional.,0
+F11401,G114,Communication was friendly and professional during the first interview. The experience was respectful.,1
+F00602,G006,They did not explain what would happen next during the screening stage. I found the process stressful.,0
+F00607,G006,They did not explain what would happen next throughout the recruitment process. It came across as unfair.,0
+F10806,G108,I was kept informed during the waiting period after the final interview. I would describe it as supportive.,1
+F01004,G010,My request for accessibility support was ignored during the follow-up. In general it seemed dismissive.,0
+F00603,G006,They did not explain what would happen next before the assessment. That was a disappointing experience.,0
+F01404,G014,Communication felt rude and unprofessional during the follow-up. In general it seemed stressful.,0
+F10300,G103,"I appreciated the detailed feedback after my application after the application. Overall, it felt fair.",1
+F11105,G111,The schedule was flexible and convenient while arranging the interview. The overall impression was timely.,1
+F11302,G113,The team gave useful advice on my application during the screening stage. I found the process respectful.,1
+F01401,G014,Communication felt rude and unprofessional during the first interview. The experience was frustrating.,0
+F00402,G004,The application form repeatedly failed to save during the screening stage. I found the process delayed.,0
+F01007,G010,My request for accessibility support was ignored throughout the recruitment process. It came across as disorganised.,0
+F11701,G117,There was no unnecessary delay in the response during the first interview. The experience was efficient.,1
+F11002,G110,The recruiter responded to my accessibility request during the screening stage. I found the process professional.,1
+F01508,G015,I felt rushed and unable to ask questions during the online application. The process felt unfair to me.,0
+F11802,G118,The interviewer answered my concerns clearly during the screening stage. I found the process helpful.,1
+F01208,G012,I could not understand why I was rejected during the online application. The process felt unhelpful to me.,0
+F01500,G015,"I felt rushed and unable to ask questions after the application. Overall, it felt frustrating.",0
+F01204,G012,I could not understand why I was rejected during the follow-up. In general it seemed delayed.,0
+F01403,G014,Communication felt rude and unprofessional before the assessment. That was a disorganised experience.,0
+F00609,G006,They did not explain what would happen next while waiting for a decision. My impression of the experience was frustrating.,0
+F10504,G105,I felt respected throughout the hiring process during the follow-up. In general it seemed reassuring.,1
+F00906,G009,The assessment instructions were confusing and unfair after the final interview. I would describe it as frustrating.,0
+F00405,G004,The application form repeatedly failed to save while arranging the interview. The overall impression was disappointing.,0
+F00307,G003,I waited for weeks with no updates throughout the recruitment process. It came across as unhelpful.,0
+F10607,G106,They promptly explained the next steps throughout the recruitment process. It came across as fair.,1
+F10402,G104,The application form was simple and easy to complete during the screening stage. I found the process timely.,1
+F01905,G019,The process discouraged me from applying again while arranging the interview. The overall impression was dismissive.,0
+F11201,G112,I understood the purpose of each hiring stage during the first interview. The experience was fair.,1
+F11608,G116,The instructions were not confusing during the online application. The process felt supportive to me.,1
+F00100,G001,"The recruiter ignored several of my questions after the application. Overall, it felt confusing.",0
+F00702,G007,The interviewer seemed unprepared and distracted during the screening stage. I found the process disappointing.,0
+F11906,G119,The process made me confident about applying again after the final interview. I would describe it as respectful.,1
+F00605,G006,They did not explain what would happen next while arranging the interview. The overall impression was confusing.,0
+F01107,G011,The interview schedule changed at the last minute throughout the recruitment process. It came across as stressful.,0
+F10107,G101,The recruiter listened carefully to my questions throughout the recruitment process. It came across as efficient.,1
+F00008,G000,I never received a reply after submitting my application during the online application. The process felt stressful to me.,0
+F11204,G112,I understood the purpose of each hiring stage during the follow-up. In general it seemed timely.,1
+F11807,G118,The interviewer answered my concerns clearly throughout the recruitment process. It came across as respectful.,1
+F10201,G102,The interview started on time and felt organised during the first interview. The experience was fair.,1
+F10200,G102,"The interview started on time and felt organised after the application. Overall, it felt professional.",1
+F11405,G114,Communication was friendly and professional while arranging the interview. The overall impression was reassuring.,1
+F00203,G002,My interview was cancelled without an explanation before the assessment. That was a frustrating experience.,0
+F10104,G101,The recruiter listened carefully to my questions during the follow-up. In general it seemed respectful.,1
+F10601,G106,They promptly explained the next steps during the first interview. The experience was smooth.,1
+F00808,G008,I was given conflicting information about the role during the online application. The process felt delayed to me.,0
+F00006,G000,I never received a reply after submitting my application after the final interview. I would describe it as delayed.,0
+F00102,G001,The recruiter ignored several of my questions during the screening stage. I found the process unfair.,0
+F00204,G002,My interview was cancelled without an explanation during the follow-up. In general it seemed delayed.,0
+F10902,G109,The assessment instructions were fair and transparent during the screening stage. I found the process clear.,1
+F01006,G010,My request for accessibility support was ignored after the final interview. I would describe it as delayed.,0
+F10004,G100,I received clear instructions before the interview during the follow-up. In general it seemed supportive.,1
+F01104,G011,The interview schedule changed at the last minute during the follow-up. In general it seemed frustrating.,0
+F10802,G108,I was kept informed during the waiting period during the screening stage. I found the process helpful.,1
+F11503,G115,I did not feel rushed during the discussion before the assessment. That was a efficient experience.,1
+F10000,G100,"I received clear instructions before the interview after the application. Overall, it felt helpful.",1
+F01809,G018,My concerns were not taken seriously while waiting for a decision. My impression of the experience was disorganised.,0
+F00901,G009,The assessment instructions were confusing and unfair during the first interview. The experience was unhelpful.,0
+F01102,G011,The interview schedule changed at the last minute during the screening stage. I found the process unfair.,0
+F11909,G119,The process made me confident about applying again while waiting for a decision. My impression of the experience was efficient.,1
+F01100,G011,"The interview schedule changed at the last minute after the application. Overall, it felt confusing.",0
+F10401,G104,The application form was simple and easy to complete during the first interview. The experience was respectful.,1
+F00700,G007,"The interviewer seemed unprepared and distracted after the application. Overall, it felt disorganised.",0
+F10905,G109,The assessment instructions were fair and transparent while arranging the interview. The overall impression was supportive.,1
+F10309,G103,I appreciated the detailed feedback after my application while waiting for a decision. My impression of the experience was professional.,1
+F10500,G105,"I felt respected throughout the hiring process after the application. Overall, it felt respectful.",1
+F11505,G115,I did not feel rushed during the discussion while arranging the interview. The overall impression was helpful.,1
+F00504,G005,I felt dismissed during the hiring process during the follow-up. In general it seemed disappointing.,0
+F11603,G116,The instructions were not confusing before the assessment. That was a reassuring experience.,1
+F00105,G001,The recruiter ignored several of my questions while arranging the interview. The overall impression was delayed.,0
+F10706,G107,The interviewer was prepared and supportive after the final interview. I would describe it as fair.,1
+F11600,G116,"The instructions were not confusing after the application. Overall, it felt timely.",1
+F00601,G006,They did not explain what would happen next during the first interview. The experience was disorganised.,0
+F10207,G102,The interview started on time and felt organised throughout the recruitment process. It came across as reassuring.,1
+F00303,G003,I waited for weeks with no updates before the assessment. That was a delayed experience.,0
+F11209,G112,I understood the purpose of each hiring stage while waiting for a decision. My impression of the experience was clear.,1
+F10901,G109,The assessment instructions were fair and transparent during the first interview. The experience was helpful.,1
+F00506,G005,I felt dismissed during the hiring process after the final interview. I would describe it as confusing.,0
+F00806,G008,I was given conflicting information about the role after the final interview. I would describe it as dismissive.,0
+F10001,G100,I received clear instructions before the interview during the first interview. The experience was clear.,1
+F01205,G012,I could not understand why I was rejected while arranging the interview. The overall impression was disorganised.,0
+F10800,G108,"I was kept informed during the waiting period after the application. Overall, it felt efficient.",1
+F00202,G002,My interview was cancelled without an explanation during the screening stage. I found the process dismissive.,0
+F01400,G014,"Communication felt rude and unprofessional after the application. Overall, it felt dismissive.",0
+F01908,G019,The process discouraged me from applying again during the online application. The process felt disorganised to me.,0
+F01600,G016,"The instructions were not clear after the application. Overall, it felt delayed.",0
+F01109,G011,The interview schedule changed at the last minute while waiting for a decision. My impression of the experience was unhelpful.,0
+F10508,G105,I felt respected throughout the hiring process during the online application. The process felt fair to me.,1
+F10005,G100,I received clear instructions before the interview while arranging the interview. The overall impression was respectful.,1
+F11208,G112,I understood the purpose of each hiring stage during the online application. The process felt helpful to me.,1
+F00309,G003,I waited for weeks with no updates while waiting for a decision. My impression of the experience was unprofessional.,0
+F11905,G119,The process made me confident about applying again while arranging the interview. The overall impression was supportive.,1
+F11907,G119,The process made me confident about applying again throughout the recruitment process. It came across as timely.,1
+F10302,G103,I appreciated the detailed feedback after my application during the screening stage. I found the process respectful.,1
+F01601,G016,The instructions were not clear during the first interview. The experience was disorganised.,0
+F01603,G016,The instructions were not clear before the assessment. That was a disappointing experience.,0
+F10708,G107,The interviewer was prepared and supportive during the online application. The process felt respectful to me.,1
+F10506,G105,I felt respected throughout the hiring process after the final interview. I would describe it as clear.,1
+F10204,G102,The interview started on time and felt organised during the follow-up. In general it seemed timely.,1
+F10406,G104,The application form was simple and easy to complete after the final interview. I would describe it as helpful.,1
+F00502,G005,I felt dismissed during the hiring process during the screening stage. I found the process disorganised.,0
+F00600,G006,"They did not explain what would happen next after the application. Overall, it felt delayed.",0
+F10700,G107,"The interviewer was prepared and supportive after the application. Overall, it felt smooth.",1
+F01901,G019,The process discouraged me from applying again during the first interview. The experience was unhelpful.,0
+F01307,G013,The feedback was vague and unhelpful throughout the recruitment process. It came across as unhelpful.,0
+F00004,G000,I never received a reply after submitting my application during the follow-up. In general it seemed dismissive.,0
+F00109,G001,The recruiter ignored several of my questions while waiting for a decision. My impression of the experience was unhelpful.,0
+F11304,G113,The team gave useful advice on my application during the follow-up. In general it seemed smooth.,1
+F00705,G007,The interviewer seemed unprepared and distracted while arranging the interview. The overall impression was unprofessional.,0
+F01705,G017,I experienced unnecessary delays at every stage while arranging the interview. The overall impression was unprofessional.,0
+F11206,G112,I understood the purpose of each hiring stage after the final interview. I would describe it as efficient.,1
+F01902,G019,The process discouraged me from applying again during the screening stage. I found the process confusing.,0
+F01408,G014,Communication felt rude and unprofessional during the online application. The process felt unprofessional to me.,0
+F10703,G107,The interviewer was prepared and supportive before the assessment. That was a helpful experience.,1
+F00304,G003,I waited for weeks with no updates during the follow-up. In general it seemed disorganised.,0
+F00002,G000,I never received a reply after submitting my application during the screening stage. I found the process unprofessional.,0
+F00505,G005,I felt dismissed during the hiring process while arranging the interview. The overall impression was unhelpful.,0
+F00909,G009,The assessment instructions were confusing and unfair while waiting for a decision. My impression of the experience was stressful.,0
+F01003,G010,My request for accessibility support was ignored before the assessment. That was a unfair experience.,0
+F00900,G009,"The assessment instructions were confusing and unfair after the application. Overall, it felt disappointing.",0
+F11008,G110,The recruiter responded to my accessibility request during the online application. The process felt efficient to me.,1
+F10303,G103,I appreciated the detailed feedback after my application before the assessment. That was a timely experience.,1
+F11307,G113,The team gave useful advice on my application throughout the recruitment process. It came across as helpful.,1
+F00005,G000,I never received a reply after submitting my application while arranging the interview. The overall impression was frustrating.,0
+F11601,G116,The instructions were not confusing during the first interview. The experience was smooth.,1
+F01803,G018,My concerns were not taken seriously before the assessment. That was a confusing experience.,0
+F11107,G111,The schedule was flexible and convenient throughout the recruitment process. It came across as efficient.,1
+F10208,G102,The interview started on time and felt organised during the online application. The process felt helpful to me.,1
+F11606,G116,The instructions were not confusing after the final interview. I would describe it as professional.,1
+F01608,G016,The instructions were not clear during the online application. The process felt dismissive to me.,0
+F00805,G008,I was given conflicting information about the role while arranging the interview. The overall impression was unfair.,0
+F11308,G113,The team gave useful advice on my application during the online application. The process felt clear to me.,1
+F01909,G019,The process discouraged me from applying again while waiting for a decision. My impression of the experience was stressful.,0
+F00306,G003,I waited for weeks with no updates after the final interview. I would describe it as disappointing.,0
+F01203,G012,I could not understand why I was rejected before the assessment. That was a frustrating experience.,0
+F01904,G019,The process discouraged me from applying again during the follow-up. In general it seemed unfair.,0
+F00703,G007,The interviewer seemed unprepared and distracted before the assessment. That was a unhelpful experience.,0
+F10807,G108,I was kept informed during the waiting period throughout the recruitment process. It came across as respectful.,1
+F01101,G011,The interview schedule changed at the last minute during the first interview. The experience was unprofessional.,0
+F10306,G103,I appreciated the detailed feedback after my application after the final interview. I would describe it as reassuring.,1
+F11306,G113,The team gave useful advice on my application after the final interview. I would describe it as reassuring.,1
+F11007,G110,The recruiter responded to my accessibility request throughout the recruitment process. It came across as smooth.,1
+F11801,G118,The interviewer answered my concerns clearly during the first interview. The experience was reassuring.,1
+F11809,G118,The interviewer answered my concerns clearly while waiting for a decision. My impression of the experience was smooth.,1
+F10803,G108,I was kept informed during the waiting period before the assessment. That was a clear experience.,1
+F11806,G118,The interviewer answered my concerns clearly after the final interview. I would describe it as supportive.,1
+F00302,G003,I waited for weeks with no updates during the screening stage. I found the process frustrating.,0
+F01701,G017,I experienced unnecessary delays at every stage during the first interview. The experience was stressful.,0
+F01503,G015,I felt rushed and unable to ask questions before the assessment. That was a stressful experience.,0
+F10501,G105,I felt respected throughout the hiring process during the first interview. The experience was timely.,1
+F01808,G018,My concerns were not taken seriously during the online application. The process felt delayed to me.,0
+F01402,G014,Communication felt rude and unprofessional during the screening stage. I found the process delayed.,0
+F11408,G114,Communication was friendly and professional during the online application. The process felt professional to me.,1
+F11106,G111,The schedule was flexible and convenient after the final interview. I would describe it as smooth.,1
+F10203,G102,The interview started on time and felt organised before the assessment. That was a respectful experience.,1
+F10305,G103,I appreciated the detailed feedback after my application while arranging the interview. The overall impression was efficient.,1
+F10908,G109,The assessment instructions were fair and transparent during the online application. The process felt smooth to me.,1
+F00905,G009,The assessment instructions were confusing and unfair while arranging the interview. The overall impression was dismissive.,0
+F11805,G118,The interviewer answered my concerns clearly while arranging the interview. The overall impression was fair.,1
+F01106,G011,The interview schedule changed at the last minute after the final interview. I would describe it as disorganised.,0
+F01201,G012,I could not understand why I was rejected during the first interview. The experience was unfair.,0
+F11500,G115,"I did not feel rushed during the discussion after the application. Overall, it felt respectful.",1
+F00802,G008,I was given conflicting information about the role during the screening stage. I found the process unhelpful.,0
+F10400,G104,"The application form was simple and easy to complete after the application. Overall, it felt supportive.",1
+F11903,G119,The process made me confident about applying again before the assessment. That was a professional experience.,1
+F10603,G106,They promptly explained the next steps before the assessment. That was a reassuring experience.,1
+F00704,G007,The interviewer seemed unprepared and distracted during the follow-up. In general it seemed confusing.,0
+F00305,G003,I waited for weeks with no updates while arranging the interview. The overall impression was stressful.,0
+F10202,G102,The interview started on time and felt organised during the screening stage. I found the process supportive.,1
+F11305,G113,The team gave useful advice on my application while arranging the interview. The overall impression was efficient.,1
+F01009,G010,My request for accessibility support was ignored while waiting for a decision. My impression of the experience was disappointing.,0
+F11706,G117,There was no unnecessary delay in the response after the final interview. I would describe it as fair.,1
+F11803,G118,The interviewer answered my concerns clearly before the assessment. That was a clear experience.,1
+F10409,G104,The application form was simple and easy to complete while waiting for a decision. My impression of the experience was fair.,1
+F11904,G119,The process made me confident about applying again during the follow-up. In general it seemed fair.,1
+F01801,G018,My concerns were not taken seriously during the first interview. The experience was disappointing.,0
+F01900,G019,"The process discouraged me from applying again after the application. Overall, it felt disappointing.",0
+F11702,G117,There was no unnecessary delay in the response during the screening stage. I found the process reassuring.,1
+F11100,G111,"The schedule was flexible and convenient after the application. Overall, it felt clear.",1
+F10709,G107,The interviewer was prepared and supportive while waiting for a decision. My impression of the experience was timely.,1
+F01605,G016,The instructions were not clear while arranging the interview. The overall impression was confusing.,0
+F11704,G117,There was no unnecessary delay in the response during the follow-up. In general it seemed clear.,1
+F01804,G018,My concerns were not taken seriously during the follow-up. In general it seemed unprofessional.,0
+F01507,G015,I felt rushed and unable to ask questions throughout the recruitment process. It came across as unprofessional.,0
+F10801,G108,I was kept informed during the waiting period during the first interview. The experience was reassuring.,1
+F10003,G100,I received clear instructions before the interview before the assessment. That was a fair experience.,1
+F11402,G114,Communication was friendly and professional during the screening stage. I found the process timely.,1
+F01001,G010,My request for accessibility support was ignored during the first interview. The experience was confusing.,0
+F00209,G002,My interview was cancelled without an explanation while waiting for a decision. My impression of the experience was confusing.,0
+F11102,G111,The schedule was flexible and convenient during the screening stage. I found the process fair.,1
+F00104,G001,The recruiter ignored several of my questions during the follow-up. In general it seemed frustrating.,0
+F01807,G018,My concerns were not taken seriously throughout the recruitment process. It came across as frustrating.,0
+F01509,G015,I felt rushed and unable to ask questions while waiting for a decision. My impression of the experience was dismissive.,0
+F01302,G013,The feedback was vague and unhelpful during the screening stage. I found the process frustrating.,0
+F01606,G016,The instructions were not clear after the final interview. I would describe it as unprofessional.,0
+F11001,G110,The recruiter responded to my accessibility request during the first interview. The experience was clear.,1
+F00807,G008,I was given conflicting information about the role throughout the recruitment process. It came across as frustrating.,0
+F10103,G101,The recruiter listened carefully to my questions before the assessment. That was a supportive experience.,1
+F01008,G010,My request for accessibility support was ignored during the online application. The process felt stressful to me.,0
+F00508,G005,I felt dismissed during the hiring process during the online application. The process felt unfair to me.,0
+F11109,G111,The schedule was flexible and convenient while waiting for a decision. My impression of the experience was helpful.,1
+F11101,G111,The schedule was flexible and convenient during the first interview. The experience was professional.,1
+F10407,G104,The application form was simple and easy to complete throughout the recruitment process. It came across as clear.,1
+F10105,G101,The recruiter listened carefully to my questions while arranging the interview. The overall impression was timely.,1
+F10106,G101,The recruiter listened carefully to my questions after the final interview. I would describe it as smooth.,1
+F00106,G001,The recruiter ignored several of my questions after the final interview. I would describe it as disorganised.,0
+F01002,G010,My request for accessibility support was ignored during the screening stage. I found the process unprofessional.,0
+F10404,G104,The application form was simple and easy to complete during the follow-up. In general it seemed efficient.,1
+F00709,G007,The interviewer seemed unprepared and distracted while waiting for a decision. My impression of the experience was delayed.,0
+F01906,G019,The process discouraged me from applying again after the final interview. I would describe it as frustrating.,0
+F01406,G014,Communication felt rude and unprofessional after the final interview. I would describe it as unhelpful.,0
+F10502,G105,I felt respected throughout the hiring process during the screening stage. I found the process smooth.,1
+F01707,G017,I experienced unnecessary delays at every stage throughout the recruitment process. It came across as dismissive.,0
+F10701,G107,The interviewer was prepared and supportive during the first interview. The experience was efficient.,1
+F11104,G111,The schedule was flexible and convenient during the follow-up. In general it seemed respectful.,1
+F11205,G112,I understood the purpose of each hiring stage while arranging the interview. The overall impression was smooth.,1
+F11400,G114,"Communication was friendly and professional after the application. Overall, it felt supportive.",1
+F01709,G017,I experienced unnecessary delays at every stage while waiting for a decision. My impression of the experience was delayed.,0
+F10102,G101,The recruiter listened carefully to my questions during the screening stage. I found the process fair.,1
+F10507,G105,I felt respected throughout the hiring process throughout the recruitment process. It came across as professional.,1
+F01207,G012,I could not understand why I was rejected throughout the recruitment process. It came across as disappointing.,0

@@ -1,0 +1,7 @@
+{
+ "version": "0.2.0",
+ "configurations": [
+  {"name":"Rank example JD","type":"debugpy","request":"launch","program":"${workspaceFolder}/rank.py","args":["--jd-file","data/example_jd.txt","--top","10"],"cwd":"${workspaceFolder}","console":"integratedTerminal"},
+  {"name":"Reproduce all experiments","type":"debugpy","request":"launch","program":"${workspaceFolder}/train.py","cwd":"${workspaceFolder}","console":"integratedTerminal"}
+ ]
+}

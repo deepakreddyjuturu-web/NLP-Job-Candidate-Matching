@@ -1,0 +1,14 @@
+{
+  "architecture": "Skip-gram",
+  "dimension": 80,
+  "window": 7,
+  "pooling": "mean",
+  "epochs": 10,
+  "dev_MAP": 0.8187235380286291,
+  "test_MAP": 0.7320928136948766,
+  "test_P@10": 0.7875000000000001,
+  "test_NDCG@10": 0.8081678821048152,
+  "vocab": 603,
+  "test_cv_token_coverage": 0.9998613809523554,
+  "jd_token_coverage": 0.6787261615601913
+}

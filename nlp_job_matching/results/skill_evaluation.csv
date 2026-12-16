@@ -1,0 +1,131 @@
+skill_a,skill_b,label,prediction,levenshtein,trigram_jaccard,correct
+Python,Python3,1,1,1.0,1.0,True
+Python,Py,1,1,1.0,1.0,True
+Python 3,python,1,1,1.0,1.0,True
+scikit-learn,sklearn,1,1,1.0,1.0,True
+scikit learn,scikit-learn,1,1,1.0,1.0,True
+SQL,structured query language,1,1,1.0,1.0,True
+MySQL,my sql,1,1,1.0,1.0,True
+PostgreSQL,postgres,1,1,1.0,1.0,True
+Java,Java SE,1,1,1.0,1.0,True
+JavaScript,JS,1,1,1.0,1.0,True
+JavaScript,ECMAScript,1,1,1.0,1.0,True
+Java script,JavaScript,1,1,1.0,1.0,True
+C++,cpp,1,1,1.0,1.0,True
+C#,c sharp,1,1,1.0,1.0,True
+HTML,HTML5,1,1,1.0,1.0,True
+CSS,CSS3,1,1,1.0,1.0,True
+AWS,Amazon Web Services,1,1,1.0,1.0,True
+Azure,Microsoft Azure,1,1,1.0,1.0,True
+Excel,MS Excel,1,1,1.0,1.0,True
+network security,cybersecurity,1,1,1.0,1.0,True
+computer aided design,CAD,1,1,1.0,1.0,True
+AutoCAD,CAD,1,1,1.0,1.0,True
+SolidWorks,solid works,1,1,1.0,1.0,True
+customer relationship management,CRM,1,1,1.0,1.0,True
+Salesforce,CRM,1,1,1.0,1.0,True
+talent acquisition,recruitment,1,1,1.0,1.0,True
+onboarding,on boarding,1,1,1.0,1.0,True
+patient care,clinical care,1,1,1.0,1.0,True
+medical records,EHR,1,1,1.0,1.0,True
+medical records,EMR,1,1,1.0,1.0,True
+vitals,vital signs,1,1,1.0,1.0,True
+infection prevention,infection control,1,1,1.0,1.0,True
+care plan,care planning,1,1,1.0,1.0,True
+curriculum design,curriculum development,1,1,1.0,1.0,True
+lesson plan,lesson planning,1,1,1.0,1.0,True
+class management,classroom management,1,1,1.0,1.0,True
+educational technology,edtech,1,1,1.0,1.0,True
+performance review,performance management,1,1,1.0,1.0,True
+book keeping,bookkeeping,1,1,1.0,1.0,True
+GL accounting,general ledger,1,1,1.0,1.0,True
+AP processing,accounts payable,1,1,1.0,1.0,True
+AR processing,accounts receivable,1,1,1.0,1.0,True
+financial statements,financial reporting,1,1,1.0,1.0,True
+financial modelling,financial analysis,1,1,1.0,1.0,True
+financial modeling,financial analysis,1,1,1.0,1.0,True
+quality assurance,quality control,1,1,1.0,1.0,True
+RCA,root cause analysis,1,1,1.0,1.0,True
+lead generation,prospecting,1,1,1.0,1.0,True
+client management,account management,1,1,1.0,1.0,True
+problem-solving,problem solving,1,1,1.0,1.0,True
+pythn,python,1,1,0.8333333333333334,0.5,True
+javascrpt,javascript,1,1,0.9,0.6428571428571429,True
+clasroom management,classroom management,1,1,0.95,0.8695652173913043,True
+recuitment,recruitment,1,1,0.9090909090909091,0.6666666666666666,True
+troubleshoting,troubleshooting,1,1,0.9333333333333333,0.8333333333333334,True
+scheduling,schedulling,1,1,0.9090909090909091,0.7857142857142857,True
+acct payable,accounts payable,1,0,0.75,0.5238095238095238,False
+fin reporting,financial reporting,1,0,0.6842105263157895,0.5652173913043478,False
+net sec,network security,1,0,0.4375,0.22727272727272727,False
+HR management information system,HRIS,1,0,0.125,0.05263157894736842,False
+lesson prep,lesson planning,1,0,0.5333333333333333,0.36363636363636365,False
+employee induction,onboarding,1,0,0.16666666666666663,0.0,False
+Microsoft spreadsheet,Excel,1,0,0.09523809523809523,0.0,False
+educational assessment,student assessment,1,0,0.5909090909090908,0.3548387096774194,False
+clinical recordkeeping,clinical documentation,1,0,0.5,0.23076923076923078,False
+Java,JavaScript,0,0,0.4,0.2857142857142857,True
+SQL,MySQL,0,0,0.6,0.3333333333333333,True
+SQL,PostgreSQL,0,0,0.30000000000000004,0.21428571428571427,True
+MySQL,PostgreSQL,0,0,0.30000000000000004,0.1875,True
+C++,C#,0,0,0.33333333333333337,0.125,True
+HTML,CSS,0,0,0.0,0.0,True
+Python,Java,0,0,0.0,0.0,True
+Python,PyTorch,0,0,0.4285714285714286,0.21428571428571427,True
+scikit-learn,science learning,0,0,0.5625,0.28,True
+Linux,Linux administration,0,0,0.25,0.2608695652173913,True
+AWS,Azure,0,0,0.19999999999999996,0.09090909090909091,True
+data analysis,financial analysis,0,0,0.6111111111111112,0.34615384615384615,True
+financial analysis,investment analysis,0,0,0.5263157894736843,0.28125,True
+Excel,excellent,0,0,0.5555555555555556,0.38461538461538464,True
+Git,GitHub,0,0,0.5,0.3,True
+Docker,Kubernetes,0,0,0.09999999999999998,0.0,True
+recruitment,onboarding,0,0,0.09090909090909094,0.0,True
+recruitment,recruiter,0,0,0.7272727272727273,0.4117647058823529,True
+employee relations,customer relations,0,0,0.6666666666666667,0.3333333333333333,True
+employee benefits,benefits budgeting,0,0,0.4782608695652174,0.25,True
+payroll,onboarding,0,0,0.09999999999999998,0.0,True
+training,trading,0,0,0.75,0.46153846153846156,True
+financial reporting,report writing,0,0,0.26315789473684215,0.32142857142857145,True
+budgeting,forecasting,0,0,0.36363636363636365,0.2,True
+bookkeeping,payroll,0,0,0.0,0.0,True
+tax compliance,safety compliance,0,0,0.7058823529411764,0.4583333333333333,True
+general ledger,general management,0,0,0.5555555555555556,0.2857142857142857,True
+accounts payable,accounts receivable,0,0,0.6842105263157895,0.5,True
+account management,accounting,0,0,0.5,0.2916666666666667,True
+account management,project management,0,0,0.6666666666666667,0.4444444444444444,True
+quality control,infection control,0,0,0.5294117647058824,0.2857142857142857,True
+risk management,project management,0,0,0.6666666666666667,0.4230769230769231,True
+patient care,caregiver,0,0,0.25,0.13636363636363635,True
+care planning,lesson planning,0,0,0.6,0.391304347826087,True
+medical records,student records,0,0,0.5333333333333333,0.3076923076923077,True
+medical terminology,technical terminology,0,1,0.8095238095238095,0.5925925925925926,False
+patient safety,safety compliance,0,0,0.11764705882352944,0.20689655172413793,True
+student assessment,risk assessment,0,0,0.33333333333333337,0.12903225806451613,True
+lesson planning,curriculum development,0,0,0.13636363636363635,0.0,True
+classroom management,classroom,0,0,0.44999999999999996,0.43478260869565216,True
+curriculum design,mechanical design,0,0,0.2727272727272727,0.023809523809523808,True
+special education,education,0,0,0.5294117647058824,0.5,True
+educational technology,technical support,0,0,0.25,0.125,True
+clinical documentation,documentation,0,0,0.5909090909090908,0.56,True
+customer service,sales,0,0,0.1875,0.0,True
+market research,investment research,0,0,0.1578947368421053,0.0,True
+negotiation,navigation,0,0,0.5454545454545454,0.3157894736842105,True
+lead generation,leadership,0,0,0.4666666666666667,0.16,True
+presentation,preservation,0,1,0.8333333333333334,0.5555555555555556,False
+network security,network,0,0,0.4375,0.42105263157894735,True
+technical support,technical drawing,0,0,0.5882352941176471,0.35714285714285715,True
+troubleshooting,testing,0,0,0.4666666666666667,0.23809523809523808,True
+mechanical engineering,electrical engineering,0,0,0.36363636363636365,0.075,True
+technical drawing,drawing,0,0,0.4117647058823529,0.4,True
+manufacturing,marketing,0,0,0.46153846153846156,0.23809523809523808,True
+process improvement,performance improvement,0,0,0.6521739130434783,0.40625,True
+teamwork,framework,0,0,0.6666666666666667,0.23529411764705882,True
+statistics,statics,0,0,0.7,0.75,True
+machine learning,machine,0,0,0.4375,0.42105263157894735,True
+test execution,test automation,0,0,0.33333333333333337,0.18181818181818182,True
+scheduling,schooling,0,0,0.7,0.4375,True
+documentation,documentary,0,0,0.6923076923076923,0.47368421052631576,True
+forecasting,forecast,0,0,0.7272727272727273,0.5333333333333333,True
+accountancy,accountability,0,0,0.5714285714285714,0.3333333333333333,True
+graduate,graduation,0,0,0.7,0.4666666666666667,True

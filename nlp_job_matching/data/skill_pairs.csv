@@ -1,0 +1,131 @@
+skill_a,skill_b,label
+Python,Python3,1
+Python,Py,1
+Python 3,python,1
+scikit-learn,sklearn,1
+scikit learn,scikit-learn,1
+SQL,structured query language,1
+MySQL,my sql,1
+PostgreSQL,postgres,1
+Java,Java SE,1
+JavaScript,JS,1
+JavaScript,ECMAScript,1
+Java script,JavaScript,1
+C++,cpp,1
+C#,c sharp,1
+HTML,HTML5,1
+CSS,CSS3,1
+AWS,Amazon Web Services,1
+Azure,Microsoft Azure,1
+Excel,MS Excel,1
+network security,cybersecurity,1
+computer aided design,CAD,1
+AutoCAD,CAD,1
+SolidWorks,solid works,1
+customer relationship management,CRM,1
+Salesforce,CRM,1
+talent acquisition,recruitment,1
+onboarding,on boarding,1
+patient care,clinical care,1
+medical records,EHR,1
+medical records,EMR,1
+vitals,vital signs,1
+infection prevention,infection control,1
+care plan,care planning,1
+curriculum design,curriculum development,1
+lesson plan,lesson planning,1
+class management,classroom management,1
+educational technology,edtech,1
+performance review,performance management,1
+book keeping,bookkeeping,1
+GL accounting,general ledger,1
+AP processing,accounts payable,1
+AR processing,accounts receivable,1
+financial statements,financial reporting,1
+financial modelling,financial analysis,1
+financial modeling,financial analysis,1
+quality assurance,quality control,1
+RCA,root cause analysis,1
+lead generation,prospecting,1
+client management,account management,1
+problem-solving,problem solving,1
+pythn,python,1
+javascrpt,javascript,1
+clasroom management,classroom management,1
+recuitment,recruitment,1
+troubleshoting,troubleshooting,1
+scheduling,schedulling,1
+acct payable,accounts payable,1
+fin reporting,financial reporting,1
+net sec,network security,1
+HR management information system,HRIS,1
+lesson prep,lesson planning,1
+employee induction,onboarding,1
+Microsoft spreadsheet,Excel,1
+educational assessment,student assessment,1
+clinical recordkeeping,clinical documentation,1
+Java,JavaScript,0
+SQL,MySQL,0
+SQL,PostgreSQL,0
+MySQL,PostgreSQL,0
+C++,C#,0
+HTML,CSS,0
+Python,Java,0
+Python,PyTorch,0
+scikit-learn,science learning,0
+Linux,Linux administration,0
+AWS,Azure,0
+data analysis,financial analysis,0
+financial analysis,investment analysis,0
+Excel,excellent,0
+Git,GitHub,0
+Docker,Kubernetes,0
+recruitment,onboarding,0
+recruitment,recruiter,0
+employee relations,customer relations,0
+employee benefits,benefits budgeting,0
+payroll,onboarding,0
+training,trading,0
+financial reporting,report writing,0
+budgeting,forecasting,0
+bookkeeping,payroll,0
+tax compliance,safety compliance,0
+general ledger,general management,0
+accounts payable,accounts receivable,0
+account management,accounting,0
+account management,project management,0
+quality control,infection control,0
+risk management,project management,0
+patient care,caregiver,0
+care planning,lesson planning,0
+medical records,student records,0
+medical terminology,technical terminology,0
+patient safety,safety compliance,0
+student assessment,risk assessment,0
+lesson planning,curriculum development,0
+classroom management,classroom,0
+curriculum design,mechanical design,0
+special education,education,0
+educational technology,technical support,0
+clinical documentation,documentation,0
+customer service,sales,0
+market research,investment research,0
+negotiation,navigation,0
+lead generation,leadership,0
+presentation,preservation,0
+network security,network,0
+technical support,technical drawing,0
+troubleshooting,testing,0
+mechanical engineering,electrical engineering,0
+technical drawing,drawing,0
+manufacturing,marketing,0
+process improvement,performance improvement,0
+teamwork,framework,0
+statistics,statics,0
+machine learning,machine,0
+test execution,test automation,0
+scheduling,schooling,0
+documentation,documentary,0
+forecasting,forecast,0
+accountancy,accountability,0
+graduate,graduation,0

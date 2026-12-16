@@ -1,0 +1,94 @@
+[
+  {
+    "features": "TF-IDF",
+    "model": "SVM",
+    "dev_macro_f1": 0.9118249094630766,
+    "accuracy": 0.875,
+    "macro_f1": 0.873015873015873,
+    "seconds": 0.06458392199999707,
+    "confusion": [
+      [
+        40,
+        0
+      ],
+      [
+        10,
+        30
+      ]
+    ],
+    "params": {
+      "lr": 0.01,
+      "lam": 0.01,
+      "epochs": 30
+    }
+  },
+  {
+    "features": "TF-IDF",
+    "model": "NN",
+    "dev_macro_f1": 0.7774504990999835,
+    "accuracy": 0.7375,
+    "macro_f1": 0.7250859106529209,
+    "seconds": 0.09335409599998457,
+    "confusion": [
+      [
+        38,
+        2
+      ],
+      [
+        19,
+        21
+      ]
+    ],
+    "params": {
+      "lr": 0.003,
+      "hidden": 24,
+      "epochs": 35
+    }
+  },
+  {
+    "features": "Word2Vec",
+    "model": "SVM",
+    "dev_macro_f1": 0.5628415300546448,
+    "accuracy": 0.725,
+    "macro_f1": 0.7186700767263428,
+    "seconds": 0.10265940699991916,
+    "confusion": [
+      [
+        35,
+        5
+      ],
+      [
+        17,
+        23
+      ]
+    ],
+    "params": {
+      "lr": 0.03,
+      "lam": 0.03,
+      "epochs": 50
+    }
+  },
+  {
+    "features": "Word2Vec",
+    "model": "NN",
+    "dev_macro_f1": 0.5465587044534412,
+    "accuracy": 0.65,
+    "macro_f1": 0.638942617666022,
+    "seconds": 0.12196257099992636,
+    "confusion": [
+      [
+        33,
+        7
+      ],
+      [
+        21,
+        19
+      ]
+    ],
+    "params": {
+      "lr": 0.001,
+      "hidden": 24,
+      "epochs": 50
+    }
+  }
+]

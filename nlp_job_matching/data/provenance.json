@@ -1,0 +1,21 @@
+{
+  "source": "https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset",
+  "download_api": "https://www.kaggle.com/api/v1/datasets/download/snehaanbhawal/resume-dataset",
+  "source_filename": "Resume/Resume.csv",
+  "source_sha256": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d",
+  "source_rows_nonnull": 2484,
+  "selected_after_raw_dedup": 916,
+  "anonymised_unique": 916,
+  "categories": [
+    "INFORMATION-TECHNOLOGY",
+    "ENGINEERING",
+    "FINANCE",
+    "ACCOUNTANT",
+    "HEALTHCARE",
+    "HR",
+    "SALES",
+    "TEACHER"
+  ],
+  "privacy": "Allowlist projection of generic professional tokens; raw CSV and original IDs excluded.",
+  "retrieved": "2026-12-16"
+}

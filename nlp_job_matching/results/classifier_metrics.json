@@ -1,0 +1,140 @@
+[
+  {
+    "model": "Scratch SVM / scaled",
+    "params": {
+      "lr": 0.03,
+      "epochs": 15,
+      "lam": 0.03
+    },
+    "dev_macro_f1": 0.8365162003962061,
+    "accuracy": 0.9130434782608695,
+    "macro_f1": 0.8339256501382073,
+    "seconds": 0.12020995900002163,
+    "confusion": [
+      [
+        1180,
+        108
+      ],
+      [
+        20,
+        164
+      ]
+    ]
+  },
+  {
+    "model": "Scratch NN / scaled",
+    "params": {
+      "lr": 0.001,
+      "hidden": 64,
+      "epochs": 70,
+      "lam": 0.001
+    },
+    "dev_macro_f1": 0.8866055449790666,
+    "accuracy": 0.9422554347826086,
+    "macro_f1": 0.8741114504047207,
+    "seconds": 3.420395112999927,
+    "confusion": [
+      [
+        1235,
+        53
+      ],
+      [
+        32,
+        152
+      ]
+    ]
+  },
+  {
+    "model": "Scratch SVM / unscaled",
+    "params": {
+      "lr": 0.03,
+      "epochs": 15,
+      "lam": 0.03
+    },
+    "dev_macro_f1": 0.7369318582199986,
+    "accuracy": 0.8505434782608695,
+    "macro_f1": 0.720530770611546,
+    "seconds": 0.12220331299999998,
+    "confusion": [
+      [
+        1128,
+        160
+      ],
+      [
+        60,
+        124
+      ]
+    ]
+  },
+  {
+    "model": "Scratch NN / unscaled",
+    "params": {
+      "lr": 0.001,
+      "hidden": 64,
+      "epochs": 70,
+      "lam": 0.001
+    },
+    "dev_macro_f1": 0.8280637254901961,
+    "accuracy": 0.9042119565217391,
+    "macro_f1": 0.8224204150813281,
+    "seconds": 3.487726471999963,
+    "confusion": [
+      [
+        1165,
+        123
+      ],
+      [
+        18,
+        166
+      ]
+    ]
+  },
+  {
+    "model": "LinearSVC L2",
+    "params": {
+      "C": 0.0075895567698846395,
+      "penalty": "l2",
+      "loss": "hinge",
+      "dual": true
+    },
+    "dev_macro_f1": 0.8327233696310787,
+    "accuracy": 0.8994565217391305,
+    "macro_f1": 0.8145540225814799,
+    "seconds": 0.26103117000002385,
+    "confusion": [
+      [
+        1160,
+        128
+      ],
+      [
+        20,
+        164
+      ]
+    ],
+    "nonzero_weights": 329
+  },
+  {
+    "model": "LinearSVC L1",
+    "params": {
+      "C": 0.0075895567698846395,
+      "penalty": "l1",
+      "loss": "squared_hinge",
+      "dual": false
+    },
+    "dev_macro_f1": 0.8266852279591133,
+    "accuracy": 0.9123641304347826,
+    "macro_f1": 0.8323277365462982,
+    "seconds": 0.1656047489999537,
+    "confusion": [
+      [
+        1180,
+        108
+      ],
+      [
+        21,
+        163
+      ]
+    ],
+    "nonzero_weights": 49
+  }
+]
